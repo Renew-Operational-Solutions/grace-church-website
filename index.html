@@ -1,0 +1,356 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Grace Church of Wichita</title>
+<meta name="description" content="Grace Church of Wichita: a Bible-centered, family-focused church. Sunday School 9:30 AM, Worship 10:30 AM at 1855 S Rock Rd, Suite 143, Wichita, KS.">
+<link rel="icon" type="image/png" href="favicon.png">
+<link rel="apple-touch-icon" href="apple-touch-icon.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;500&family=Inter:wght@400;500;600&display=swap">
+<style>
+/* VOICE warm, welcoming, plain · IDEA the church's own dark room with its lit cross · PICTURE real photos of the congregation
+   COLOUR near-black ground, logo green #3FD67A and blue #3AAEE8 · TYPE Outfit headings, Inter body · LAYOUT one page per menu item, header and footer shared */
+:root{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+html{scroll-padding-top:24px}
+body{margin:0;background:#0D0F10;color:#EEF1F3;font:16px/1.55 Inter,system-ui,sans-serif;overflow-x:clip}
+a{color:#3FD67A}a:hover{color:#7BE6A4}
+a:focus-visible,button:focus-visible{outline:3px solid #3AAEE8;outline-offset:3px}
+#nav a[aria-current="page"]:not([href="#members"]){color:#3FD67A!important}
+.sermon{position:relative;display:block;min-height:340px;border-radius:20px;overflow:hidden;text-decoration:none}
+.sermon img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}
+.sermon::after{content:"";position:absolute;inset:0;background:linear-gradient(transparent 40%,rgba(0,0,0,.75))}
+.sermon .play{position:absolute;z-index:1;left:50%;top:45%;transform:translate(-50%,-50%);width:72px;height:72px;border-radius:72px;background:#3FD67A;display:flex;align-items:center;justify-content:center}
+.sermon .cap{position:absolute;z-index:1;left:24px;bottom:20px;color:#fff;font-weight:600}
+.video{position:relative;aspect-ratio:16/9;border-radius:20px;overflow:hidden;background:#1A1F23}.video iframe{position:absolute;inset:0;width:100%;height:100%;border:0}
+.tab[aria-pressed="true"]{background:#3FD67A;color:#06210F;border-color:#3FD67A}
+.tab{min-height:48px;padding:0 22px;border-radius:999px;border:1px solid #4A545B;background:transparent;color:#EEF1F3;font:600 1rem Inter,sans-serif;cursor:pointer}
+@media (max-width:640px){h1{font-size:2.5rem!important}h2{font-size:1.75rem!important}main img:not(.sermon img){height:260px!important}.sermon{min-height:240px}header nav{gap:4px 18px!important}blockquote{font-size:1.8rem!important}}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}
+</style>
+</head>
+<body>
+<div style="background: #0D0F10; color: #EEF1F3; font-family: Inter, sans-serif">
+
+
+<div style="background: #14181B; border-bottom: 1px solid #2A3136; font-size: 0.85rem; color: #A7AFB5">
+<div style="max-width: 1200px; margin: 0 auto; padding: 0 24px; box-sizing: border-box; display: flex; flex-wrap: wrap; justify-content: center; gap: 8px 28px; padding-top: 10px; padding-bottom: 10px">
+<span>Sundays · Sunday School 9:30 AM · Worship 10:30 AM</span><span>1855 S Rock Rd, Suite 143, Wichita, KS</span>
+</div></div>
+
+<header style="max-width: 1200px; margin: 0 auto; padding: 0 24px; box-sizing: border-box; display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 16px; padding-top: 20px; padding-bottom: 20px">
+<a href="#home" style="display: flex; align-items: center; gap: 12px; text-decoration: none"><svg width="46" height="46" viewBox="-17.5 24.0 215.0 215.0" role="img" aria-label="Grace Church mark"><defs><linearGradient id="ghdg" gradientUnits="userSpaceOnUse" x1="145" y1="34" x2="60" y2="229"><stop offset="0" stop-color="#34CDB8"></stop><stop offset="0.5" stop-color="#27B4D2"></stop><stop offset="1" stop-color="#2A8EDC"></stop></linearGradient><linearGradient id="ghdc" gradientUnits="userSpaceOnUse" x1="40" y1="40" x2="140" y2="160"><stop offset="0" stop-color="#6BE38E"></stop><stop offset="1" stop-color="#1DBF5C"></stop></linearGradient></defs><path d="M141.0 79.4 A55 55 0 1 0 141.0 120.6" fill="none" stroke="url(#ghdc)" stroke-width="22"></path><path d="M145 34.0 V170 A48 48 0 0 1 97 218 H45" fill="none" stroke="url(#ghdg)" stroke-width="22"></path></svg>
+<span style="font-family: Outfit, sans-serif; font-size: 1.5rem; letter-spacing: -0.5px"><span style="color: #3FD67A">grace</span><span style="color: #3AAEE8">church</span></span></a>
+<nav aria-label="Main" id="nav" style="display: flex; flex-wrap: wrap; align-items: center; gap: 6px 28px; font-weight: 500">
+<a href="#about" style="color: #EEF1F3; text-decoration: none">About</a>
+<a href="#beliefs" style="color: #EEF1F3; text-decoration: none">Beliefs</a>
+<a href="#events" style="color: #EEF1F3; text-decoration: none">Events / Ministries</a>
+<a href="#kids" style="color: #EEF1F3; text-decoration: none">Kids &amp; Youth</a>
+<a href="https://www.youtube.com/@gracechurchofwichita" style="color: #EEF1F3; text-decoration: none">Teaching</a>
+<a href="#members" style="display: inline-flex; align-items: center; min-height: 48px; padding: 0 24px; border-radius: 999px; background: #3FD67A; color: #06210F; font-weight: 600; text-decoration: none; min-height: 44px; padding: 0 20px">Members</a>
+</nav></header>
+<main class="page" id="page-home" data-route="home" data-title="Home">
+
+<section style="max-width: 1200px; margin: 0 auto; padding: 0 24px; box-sizing: border-box; display: flex; flex-wrap: wrap; align-items: center; gap: 48px; padding-top: 48px; padding-bottom: 80px">
+<div style="flex: 1 1 440px; display: flex; flex-direction: column; gap: 24px">
+<p style="margin: 0 0 12px; font-size: 0.8rem; font-weight: 600; letter-spacing: 0.14em; text-transform: uppercase; margin: 0; color: #3FD67A">Grace Church of Wichita</p>
+<h1 style="margin: 0; font-family: Outfit, sans-serif; font-weight: 400; font-size: 4rem; line-height: 1.05; letter-spacing: -1.5px">Bible centered.<br><span style="color: #3AAEE8">Family focused.</span></h1>
+<p style="margin: 0; font-size: 1.05rem; line-height: 1.65; color: #A7AFB5; font-size: 1.2rem; max-width: 520px">A Christ-centered church focused on living out the grace of God in our daily lives, and equipping one another to be salt and light in a dark world.</p>
+<div style="display: flex; flex-wrap: wrap; gap: 12px"><a href="https://www.google.com/maps/search/?api=1&amp;query=1855+S+Rock+Rd+Suite+143+Wichita+KS+67207" style="display: inline-flex; align-items: center; min-height: 48px; padding: 0 24px; border-radius: 999px; background: #3FD67A; color: #06210F; font-weight: 600; text-decoration: none">Get Directions</a><a href="https://www.youtube.com/@gracechurchofwichita/videos" style="display: inline-flex; align-items: center; min-height: 48px; padding: 0 24px; border-radius: 999px; border: 1px solid #4A545B; color: #EEF1F3; font-weight: 500; text-decoration: none">Watch Latest Teaching</a></div>
+</div>
+<div style="flex: 1 1 420px"><img src="img/w2.jpg" alt="The Grace Church family standing in worship" style="width: 100%; height: 460px; object-fit: cover; object-position: center 45%; border-radius: 20px; display: block"></div>
+</section>
+
+<section style="background: #14181B; border-top: 1px solid #2A3136; border-bottom: 1px solid #2A3136">
+<div style="max-width: 1200px; margin: 0 auto; padding: 0 24px; box-sizing: border-box; display: flex; flex-wrap: wrap; gap: 24px; padding-top: 40px; padding-bottom: 40px">
+<div style="flex: 1 1 220px"><p style="margin: 0 0 12px; font-size: 0.8rem; font-weight: 600; letter-spacing: 0.14em; text-transform: uppercase; color: #3FD67A">Sunday School</p><p style="margin: 0; font-family: Outfit, sans-serif; font-size: 2rem">9:30 AM</p></div>
+<div style="flex: 1 1 220px"><p style="margin: 0 0 12px; font-size: 0.8rem; font-weight: 600; letter-spacing: 0.14em; text-transform: uppercase; color: #3AAEE8">Worship Service</p><p style="margin: 0; font-family: Outfit, sans-serif; font-size: 2rem">10:30 AM</p></div>
+<div style="flex: 2 1 320px"><p style="margin: 0 0 12px; font-size: 0.8rem; font-weight: 600; letter-spacing: 0.14em; text-transform: uppercase; color: #A7AFB5">Where we meet</p><p style="margin: 0 0 6px; font-size: 1.1rem">1855 S Rock Rd, Suite 143<br>Wichita, KS 67207</p><a href="https://www.google.com/maps/search/?api=1&amp;query=1855+S+Rock+Rd+Suite+143+Wichita+KS+67207" style="color: #3FD67A; font-weight: 600; text-decoration: none">Get directions →</a></div>
+</div></section>
+
+<section style="max-width: 1200px; margin: 0 auto; padding: 0 24px; box-sizing: border-box; padding-top: 96px; padding-bottom: 96px">
+<p style="margin: 0 0 12px; font-size: 0.8rem; font-weight: 600; letter-spacing: 0.14em; text-transform: uppercase; color: #3FD67A">New to Grace?</p>
+<h2 style="margin: 0; font-family: Outfit, sans-serif; font-weight: 500; font-size: 2.4rem; line-height: 1.15; color: #EEF1F3; margin-bottom: 40px">We&#39;d love to meet you.</h2>
+<div style="display: flex; flex-wrap: wrap; gap: 20px">
+<div style="flex: 1 1 300px; background: #1A1F23; border: 1px solid #2A3136; border-radius: 20px; padding: 32px; display: flex; flex-direction: column; gap: 14px"><div style="width: 40px; height: 4px; border-radius: 4px; background: #3FD67A"></div><h3 style="margin: 0; font-family: Outfit, sans-serif; font-weight: 500; font-size: 1.5rem; color: #EEF1F3">What We Believe</h3><p style="margin: 0; font-size: 1.05rem; line-height: 1.65; color: #A7AFB5; flex-grow: 1">The Bible is the inspired Word of God, and salvation is by grace through faith in Jesus Christ. Read our full statement of faith.</p><a href="#beliefs" style="color: #3FD67A; font-weight: 600; text-decoration: none">Our beliefs →</a></div>
+<div style="flex: 1 1 300px; background: #1A1F23; border: 1px solid #2A3136; border-radius: 20px; padding: 32px; display: flex; flex-direction: column; gap: 14px"><div style="width: 40px; height: 4px; border-radius: 4px; background: #3AAEE8"></div><h3 style="margin: 0; font-family: Outfit, sans-serif; font-weight: 500; font-size: 1.5rem; color: #EEF1F3">Meet Our Pastors</h3><p style="margin: 0; font-size: 1.05rem; line-height: 1.65; color: #A7AFB5; flex-grow: 1">Pastor Louis Walthers has faithfully taught God&#39;s Word for more than 25 years. Get to know our pastors, their families and our story.</p><a href="#about" style="color: #3FD67A; font-weight: 600; text-decoration: none">About us →</a></div>
+<div style="flex: 1 1 300px; background: #1A1F23; border: 1px solid #2A3136; border-radius: 20px; padding: 32px; display: flex; flex-direction: column; gap: 14px"><div style="width: 40px; height: 4px; border-radius: 4px; background: #3FD67A"></div><h3 style="margin: 0; font-family: Outfit, sans-serif; font-weight: 500; font-size: 1.5rem; color: #EEF1F3">Get Connected</h3><p style="margin: 0; font-size: 1.05rem; line-height: 1.65; color: #A7AFB5; flex-grow: 1">Find your place at Grace through Sunday School, kids and youth ministry, events and ways to serve.</p><a href="#events" style="color: #3FD67A; font-weight: 600; text-decoration: none">Events &amp; ministries →</a></div>
+</div></section>
+
+<section style="background: #14181B; border-top: 1px solid #2A3136; border-bottom: 1px solid #2A3136">
+<div style="max-width: 1200px; margin: 0 auto; padding: 0 24px; box-sizing: border-box; display: flex; flex-wrap: wrap; align-items: center; gap: 48px; padding-top: 96px; padding-bottom: 96px">
+<div style="flex: 1 1 480px"><div class="video"><iframe src="https://www.youtube-nocookie.com/embed/videoseries?list=UUgacGebVdAC-t7RbmLG3Wbg" title="Latest sermon from Grace Church of Wichita" loading="lazy" allow="accelerometer; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe></div></div>
+<div style="flex: 1 1 360px; display: flex; flex-direction: column; gap: 18px">
+<p style="margin: 0 0 12px; font-size: 0.8rem; font-weight: 600; letter-spacing: 0.14em; text-transform: uppercase; margin: 0; color: #3AAEE8">Our Latest Teaching</p>
+<h2 style="margin: 0; font-family: Outfit, sans-serif; font-weight: 500; font-size: 2.4rem; line-height: 1.15; color: #EEF1F3">Watch Sunday&#39;s message.</h2>
+<p style="margin: 0; font-size: 1.05rem; line-height: 1.65; color: #A7AFB5">The newest sermon from Grace Church plays here as soon as it&#39;s posted to YouTube.</p>
+<div style="display: flex; flex-wrap: wrap; gap: 12px"><a href="https://www.youtube.com/@gracechurchofwichita/videos" style="display: inline-flex; align-items: center; min-height: 48px; padding: 0 24px; border-radius: 999px; background: #3FD67A; color: #06210F; font-weight: 600; text-decoration: none">Watch Now</a><a href="https://www.youtube.com/@gracechurchofwichita" style="display: inline-flex; align-items: center; min-height: 48px; padding: 0 24px; border-radius: 999px; border: 1px solid #4A545B; color: #EEF1F3; font-weight: 500; text-decoration: none">All Teaching on YouTube</a></div>
+</div></div></section>
+
+<section style="max-width: 1200px; margin: 0 auto; padding: 0 24px; box-sizing: border-box; display: flex; flex-wrap: wrap; gap: 48px; padding-top: 96px; padding-bottom: 96px">
+<div style="flex: 1 1 400px; display: flex; flex-direction: column; gap: 18px">
+<p style="margin: 0 0 12px; font-size: 0.8rem; font-weight: 600; letter-spacing: 0.14em; text-transform: uppercase; margin: 0; color: #3FD67A">What We Believe</p>
+<h2 style="margin: 0; font-family: Outfit, sans-serif; font-weight: 500; font-size: 2.4rem; line-height: 1.15; color: #EEF1F3">Grace changes everything.</h2>
+<p style="margin: 0; font-size: 1.05rem; line-height: 1.65; color: #A7AFB5">We believe the Bible is God&#39;s Word and that salvation comes by grace through faith in Jesus Christ. We are non-denominational, and Scripture is our answer, no matter the situation.</p>
+<a href="#beliefs" style="color: #3FD67A; font-weight: 600; text-decoration: none">Read our beliefs →</a>
+</div>
+<div style="flex: 1 1 400px; display: flex; flex-direction: column; gap: 14px">
+<p style="margin: 0 0 12px; font-size: 0.8rem; font-weight: 600; letter-spacing: 0.14em; text-transform: uppercase; margin: 0; color: #3AAEE8">What&#39;s Happening</p>
+<div style="background: #1A1F23; border: 1px solid #2A3136; border-radius: 16px; padding: 20px 24px"><p style="margin: 0 0 4px; color: #3FD67A; font-weight: 600; font-size: 0.9rem">March 18–20, 2027</p><p style="margin: 0 0 4px; font-size: 1.15rem">Adult Fellowship Retreat</p><p style="margin: 0; color: #A7AFB5; font-size: 0.95rem">Thursday evening to Saturday afternoon · Camp David International, Hesston, KS</p></div>
+<a href="#events" style="color: #3FD67A; font-weight: 600; text-decoration: none">See all events →</a>
+</div></section>
+
+
+
+<section style="max-width: 1200px; margin: 0 auto; padding: 0 24px; box-sizing: border-box; padding-bottom: 96px">
+<div style="display: flex; flex-wrap: wrap; align-items: flex-end; justify-content: space-between; gap: 16px">
+<div><p style="margin: 0 0 12px; font-size: 0.8rem; font-weight: 600; letter-spacing: 0.14em; text-transform: uppercase; color: #3AAEE8">Follow Us</p><h2 style="margin: 0; font-family: Outfit, sans-serif; font-weight: 500; font-size: 2.4rem; line-height: 1.15; color: #EEF1F3">Stay up to date on Facebook.</h2></div>
+<a href="https://www.facebook.com/gracechurchks/" style="display: inline-flex; align-items: center; min-height: 48px; padding: 0 24px; border-radius: 999px; border: 1px solid #4A545B; color: #EEF1F3; font-weight: 500; text-decoration: none">Follow @gracechurchks</a></div></section>
+
+</main>
+<main class="page" id="page-events" data-route="events" data-title="Events / Ministries" hidden>
+
+<section style="background: #14181B; border-bottom: 1px solid #2A3136">
+<div style="max-width: 1200px; margin: 0 auto; padding: 0 24px; box-sizing: border-box; padding-top: 64px; padding-bottom: 72px; display: flex; flex-direction: column; gap: 18px">
+
+<p style="margin: 0 0 12px; font-size: 0.8rem; font-weight: 600; letter-spacing: 0.14em; text-transform: uppercase; margin: 0; color: #3FD67A">Events / Ministries</p>
+<h1 style="margin: 0; font-family: Outfit, sans-serif; font-weight: 400; font-size: 3.5rem; line-height: 1.05; letter-spacing: -1px">Life together at <span style="color: #3AAEE8">Grace.</span></h1>
+<p style="margin: 0; font-size: 1.05rem; line-height: 1.65; color: #A7AFB5; font-size: 1.2rem; max-width: 660px">Fellowship, Bible study and gatherings for the whole church family. Everyone is welcome.</p>
+</div></section>
+
+<section style="max-width: 1200px; margin: 0 auto; padding: 0 24px; box-sizing: border-box; padding-top: 80px; display: flex; flex-wrap: wrap; gap: 20px">
+<figure style="flex: 1 1 340px; margin: 0; display: flex; flex-direction: column; gap: 10px"><img src="img/bowling.jpg" alt="Grace Church family together at a bowling night" style="width: 100%; height: 360px; object-fit: cover; border-radius: 24px; display: block"><figcaption style="color: #A7AFB5; font-size: 0.9rem">Church family bowling night</figcaption></figure>
+<figure style="flex: 1 1 340px; margin: 0; display: flex; flex-direction: column; gap: 10px"><img src="img/pickleball.jpg" alt="Adults from Grace Church at the adult retreat" style="width: 100%; height: 360px; object-fit: cover; border-radius: 24px; display: block"><figcaption style="color: #A7AFB5; font-size: 0.9rem">Adult retreat</figcaption></figure>
+<figure style="flex: 1 1 340px; margin: 0; display: flex; flex-direction: column; gap: 10px"><img src="img/study.jpg" alt="Adults gathered around tables at the adult retreat" style="width: 100%; height: 360px; object-fit: cover; border-radius: 24px; display: block"><figcaption style="color: #A7AFB5; font-size: 0.9rem">Adult retreat</figcaption></figure>
+</section>
+
+<section style="max-width: 1200px; margin: 0 auto; padding: 0 24px; box-sizing: border-box; padding-top: 72px">
+<h2 style="margin: 0; font-family: Outfit, sans-serif; font-weight: 500; font-size: 2.4rem; line-height: 1.15; color: #EEF1F3; margin-bottom: 24px">Ministries</h2>
+<div style="display: flex; flex-wrap: wrap; gap: 20px">
+<div style="flex: 1 1 300px; background: #1A1F23; border: 1px solid #2A3136; border-radius: 20px; padding: 32px; display: flex; flex-direction: column; gap: 14px"><p style="margin: 0 0 12px; font-size: 0.8rem; font-weight: 600; letter-spacing: 0.14em; text-transform: uppercase; margin: 0; color: #3FD67A">Sundays · 9:30 AM</p><h2 style="margin: 0; font-family: Outfit, sans-serif; font-weight: 500; font-size: 2.4rem; line-height: 1.15; color: #EEF1F3; font-size: 1.8rem">Sunday School</h2><p style="margin: 0; font-size: 1.05rem; line-height: 1.65; color: #A7AFB5; flex-grow: 1">Adult Sunday School is taught by Pastor Larry Beck, with classes for kids at the same time.</p></div>
+<div style="flex: 1 1 300px; background: #1A1F23; border: 1px solid #2A3136; border-radius: 20px; padding: 32px; display: flex; flex-direction: column; gap: 14px"><p style="margin: 0 0 12px; font-size: 0.8rem; font-weight: 600; letter-spacing: 0.14em; text-transform: uppercase; margin: 0; color: #3AAEE8">Kids · Nursery · Teens</p><h2 style="margin: 0; font-family: Outfit, sans-serif; font-weight: 500; font-size: 2.4rem; line-height: 1.15; color: #EEF1F3; font-size: 1.8rem">Kids &amp; Youth</h2><p style="margin: 0; font-size: 1.05rem; line-height: 1.65; color: #A7AFB5; flex-grow: 1">Kids Sunday School, nursery during the main service and Salt &amp; Light, our monthly teen ministry.</p><a href="#kids" style="color: #3FD67A; font-weight: 600; text-decoration: none">Kids &amp; Youth →</a></div>
+<div style="flex: 1 1 300px; background: #1A1F23; border: 1px solid #2A3136; border-radius: 20px; padding: 32px; display: flex; flex-direction: column; gap: 14px"><p style="margin: 0 0 12px; font-size: 0.8rem; font-weight: 600; letter-spacing: 0.14em; text-transform: uppercase; margin: 0; color: #3FD67A">As scheduled</p><h2 style="margin: 0; font-family: Outfit, sans-serif; font-weight: 500; font-size: 2.4rem; line-height: 1.15; color: #EEF1F3; font-size: 1.8rem">Men&#39;s &amp; Women&#39;s Ministry</h2><p style="margin: 0; font-size: 1.05rem; line-height: 1.65; color: #A7AFB5; flex-grow: 1">Men&#39;s and women&#39;s gatherings are posted under Upcoming events as they are scheduled, labeled Men&#39;s Ministry or Women&#39;s Ministry.</p></div>
+</div></section>
+
+<section style="max-width: 1200px; margin: 0 auto; padding: 0 24px; box-sizing: border-box; padding-top: 72px; padding-bottom: 96px; display: flex; flex-wrap: wrap; gap: 40px; align-items: flex-start">
+<div style="flex: 3 1 480px; display: flex; flex-direction: column; gap: 16px">
+<h2 style="margin: 0; font-family: Outfit, sans-serif; font-weight: 500; font-size: 2.4rem; line-height: 1.15; color: #EEF1F3; margin-bottom: 8px">Upcoming events</h2>
+<div style="display: flex; flex-wrap: wrap; gap: 20px; background: #1A1F23; border: 1px solid #2A3136; border-radius: 20px; padding: 24px"><div style="width: 84px; height: 84px; border-radius: 16px; background: #0D0F10; border: 1px solid #2A3136; display: flex; flex-direction: column; align-items: center; justify-content: center"><span style="color: #3FD67A; font-weight: 600; font-size: 0.8rem; letter-spacing: 0.1em">MAR</span><span style="font-family: Outfit, sans-serif; font-size: 1.8rem; color: #EEF1F3">18–20</span></div><div style="flex: 1 1 260px; display: flex; flex-direction: column; gap: 6px"><span style="align-self: flex-start; padding: 4px 12px; border-radius: 999px; border: 1px solid #3FD67A; color: #3FD67A; font-size: 0.8rem; font-weight: 600">Adults</span><h3 style="margin: 0; font-family: Outfit, sans-serif; font-weight: 500; font-size: 1.35rem; color: #EEF1F3">Adult Fellowship Retreat</h3><p style="margin: 0; color: #3FD67A; font-weight: 600; font-size: 0.9rem">Thursday evening to Saturday afternoon · Camp David International, Hesston, KS</p><p style="margin: 0; font-size: 1.05rem; line-height: 1.65; color: #A7AFB5; font-size: 1rem">March 18–20, 2027. Sign-up coming soon.</p></div></div>
+</div>
+</section>
+</main>
+<main class="page" id="page-kids" data-route="kids" data-title="Kids & Youth" hidden>
+
+<section style="background: #14181B; border-bottom: 1px solid #2A3136">
+<div style="max-width: 1200px; margin: 0 auto; padding: 0 24px; box-sizing: border-box; padding-top: 64px; padding-bottom: 72px; display: flex; flex-direction: column; gap: 18px">
+
+<p style="margin: 0 0 12px; font-size: 0.8rem; font-weight: 600; letter-spacing: 0.14em; text-transform: uppercase; margin: 0; color: #3FD67A">Kids &amp; Youth</p>
+<h1 style="margin: 0; font-family: Outfit, sans-serif; font-weight: 400; font-size: 3.5rem; line-height: 1.05; letter-spacing: -1px">Growing kids in <span style="color: #3AAEE8">God&#39;s Word.</span></h1>
+<p style="margin: 0; font-size: 1.05rem; line-height: 1.65; color: #A7AFB5; font-size: 1.2rem; max-width: 660px">From the nursery to our teens, we partner with parents to teach the next generation who God is and how much He loves them.</p>
+</div></section>
+
+<section style="max-width: 1200px; margin: 0 auto; padding: 0 24px; box-sizing: border-box; padding-top: 80px; padding-bottom: 56px; display: flex; flex-wrap: wrap; gap: 20px">
+<img src="img/kids.jpg" alt="Kids in Sunday School holding up their crafts with their teacher" style="width: 100%; height: 520px; object-fit: cover; object-position: center 40%; border-radius: 24px; display: block">
+<div style="flex: 1 1 300px; background: #1A1F23; border: 1px solid #2A3136; border-radius: 20px; padding: 32px; display: flex; flex-direction: column; gap: 14px"><p style="margin: 0 0 12px; font-size: 0.8rem; font-weight: 600; letter-spacing: 0.14em; text-transform: uppercase; margin: 0; color: #3FD67A">Sundays · 9:30 AM</p><h2 style="margin: 0; font-family: Outfit, sans-serif; font-weight: 500; font-size: 2.4rem; line-height: 1.15; color: #EEF1F3; font-size: 1.8rem">Kids Sunday School</h2><p style="margin: 0; font-size: 1.05rem; line-height: 1.65; color: #A7AFB5; flex-grow: 1">Bible lessons made for kids before the main service, taught by Cindy Walthers.</p></div>
+<div style="flex: 1 1 300px; background: #1A1F23; border: 1px solid #2A3136; border-radius: 20px; padding: 32px; display: flex; flex-direction: column; gap: 14px"><p style="margin: 0 0 12px; font-size: 0.8rem; font-weight: 600; letter-spacing: 0.14em; text-transform: uppercase; margin: 0; color: #3AAEE8">Sundays · 10:30 AM</p><h2 style="margin: 0; font-family: Outfit, sans-serif; font-weight: 500; font-size: 2.4rem; line-height: 1.15; color: #EEF1F3; font-size: 1.8rem">Nursery</h2><p style="margin: 0; font-size: 1.05rem; line-height: 1.65; color: #A7AFB5; flex-grow: 1">A clean and fun area for kids 5 and under, available during the 10:30 AM worship service.</p><a href="#nursery" style="color: #3FD67A; font-weight: 600; text-decoration: none">Nursery details →</a></div>
+<div style="flex: 1 1 300px; background: #1A1F23; border: 1px solid #2A3136; border-radius: 20px; padding: 32px; display: flex; flex-direction: column; gap: 14px"><p style="margin: 0 0 12px; font-size: 0.8rem; font-weight: 600; letter-spacing: 0.14em; text-transform: uppercase; margin: 0; color: #3FD67A">Teens · Monthly</p><h2 style="margin: 0; font-family: Outfit, sans-serif; font-weight: 500; font-size: 2.4rem; line-height: 1.15; color: #EEF1F3; font-size: 1.8rem">Salt &amp; Light</h2><p style="margin: 0; font-size: 1.05rem; line-height: 1.65; color: #A7AFB5; flex-grow: 1">Our teen ministry meets once a month to grow in God&#39;s Word, build friendships and learn to be salt and light.</p><a href="#salt-and-light" style="color: #3FD67A; font-weight: 600; text-decoration: none">See the schedule →</a></div>
+</section>
+
+<section id="nursery" style="max-width: 1200px; margin: 0 auto; padding: 0 24px; box-sizing: border-box; padding-bottom: 56px">
+<div style="background: #1A1F23; border: 1px solid #2A3136; border-radius: 24px; padding: 40px; display: flex; flex-direction: column; gap: 24px">
+<div style="display: flex; flex-wrap: wrap; gap: 24px; align-items: flex-start; justify-content: space-between">
+<div style="flex: 1 1 480px; display: flex; flex-direction: column; gap: 14px">
+<p style="margin: 0 0 12px; font-size: 0.8rem; font-weight: 600; letter-spacing: 0.14em; text-transform: uppercase; margin: 0; color: #3AAEE8">Nursery</p>
+<h2 style="margin: 0; font-family: Outfit, sans-serif; font-weight: 500; font-size: 2.4rem; line-height: 1.15; color: #EEF1F3">Care for our littlest ones.</h2>
+<p style="margin: 0; font-size: 1.05rem; line-height: 1.65; color: #A7AFB5">Our nursery is a clean and fun area for kids 5 and under. We have a side for babies 1 and under and a side for ages 2 and up. As of now, the nursery is only available during the 10:30 AM worship service. We also have privacy for nursing mothers.</p></div>
+</div>
+<div style="display: flex; flex-wrap: wrap; gap: 12px">
+<div style="flex: 1 1 200px; background: #0D0F10; border: 1px solid #2A3136; border-radius: 16px; padding: 18px 20px"><p style="margin: 0 0 6px; color: #3FD67A; font-weight: 600; font-size: 0.8rem; letter-spacing: 0.1em; text-transform: uppercase">Ages</p><p style="margin: 0; color: #EEF1F3">5 and under</p></div>
+<div style="flex: 1 1 200px; background: #0D0F10; border: 1px solid #2A3136; border-radius: 16px; padding: 18px 20px"><p style="margin: 0 0 6px; color: #3AAEE8; font-weight: 600; font-size: 0.8rem; letter-spacing: 0.1em; text-transform: uppercase">When</p><p style="margin: 0; color: #EEF1F3">During the 10:30 AM worship service</p></div>
+<div style="flex: 1 1 200px; background: #0D0F10; border: 1px solid #2A3136; border-radius: 16px; padding: 18px 20px"><p style="margin: 0 0 6px; color: #3FD67A; font-weight: 600; font-size: 0.8rem; letter-spacing: 0.1em; text-transform: uppercase">Two sides</p><p style="margin: 0; color: #EEF1F3">Babies 1 and under · Ages 2 and up</p></div>
+<div style="flex: 1 1 200px; background: #0D0F10; border: 1px solid #2A3136; border-radius: 16px; padding: 18px 20px"><p style="margin: 0 0 6px; color: #3AAEE8; font-weight: 600; font-size: 0.8rem; letter-spacing: 0.1em; text-transform: uppercase">Nursing mothers</p><p style="margin: 0; color: #EEF1F3">Private space available</p></div>
+</div>
+<p style="margin: 0; font-size: 1.05rem; line-height: 1.65; color: #A7AFB5; font-size: 0.95rem">Want to serve in the nursery? Members can pick a Sunday on the <a href="#members" style="color: #3FD67A; font-weight: 600; text-decoration: none">nursery sign-up schedule</a>.</p>
+</div></section>
+
+<section id="salt-and-light" style="max-width: 1200px; margin: 0 auto; padding: 0 24px; box-sizing: border-box; padding-bottom: 96px">
+<div style="display: flex; flex-wrap: wrap; gap: 40px; align-items: flex-start">
+<div style="flex: 1 1 340px; display: flex; flex-direction: column; gap: 14px">
+<p style="margin: 0 0 12px; font-size: 0.8rem; font-weight: 600; letter-spacing: 0.14em; text-transform: uppercase; margin: 0; color: #3FD67A">Teen Ministry</p>
+<h2 style="margin: 0; font-family: Outfit, sans-serif; font-weight: 500; font-size: 2.4rem; line-height: 1.15; color: #EEF1F3">Salt &amp; Light</h2>
+<p style="margin: 0; font-size: 1.05rem; line-height: 1.65; color: #A7AFB5">&#8220;You are the salt of the earth... You are the light of the world.&#8221; Matthew 5:13–14. Salt &amp; Light is our teen ministry, meeting once a month.</p>
+<p style="margin: 0; font-size: 1.05rem; line-height: 1.65; color: #A7AFB5; font-size: 0.95rem">Questions? Email <a href="mailto:gracechurchofwichita@outlook.com" style="color: #3FD67A; font-weight: 600; text-decoration: none">gracechurchofwichita@outlook.com</a>.</p>
+</div>
+<div style="flex: 2 1 520px">
+<h3 style="margin: 0 0 14px; font-family: Outfit, sans-serif; font-weight: 500; font-size: 1.4rem; color: #EEF1F3">Upcoming schedule</h3>
+<div style="border: 1px solid #2A3136; border-radius: 20px; overflow: hidden; background: #1A1F23">
+<p style="margin: 0; padding: 28px 24px; color: #A7AFB5">Upcoming dates will be posted here.</p>
+</div></div></div></section>
+</main>
+<main class="page" id="page-members" data-route="members" data-title="Members" hidden>
+
+<section style="background: #14181B; border-bottom: 1px solid #2A3136">
+<div style="max-width: 1200px; margin: 0 auto; padding: 0 24px; box-sizing: border-box; padding-top: 64px; padding-bottom: 72px; display: flex; flex-direction: column; gap: 18px">
+
+<p style="margin: 0 0 12px; font-size: 0.8rem; font-weight: 600; letter-spacing: 0.14em; text-transform: uppercase; margin: 0; color: #3FD67A">Members</p>
+<h1 style="margin: 0; font-family: Outfit, sans-serif; font-weight: 400; font-size: 3.5rem; line-height: 1.05; letter-spacing: -1px">For our <span style="color: #3AAEE8">church family.</span></h1>
+<p style="margin: 0; font-size: 1.05rem; line-height: 1.65; color: #A7AFB5; font-size: 1.2rem; max-width: 660px">Sign up to serve, give, and stay connected with Grace Church through the week.</p>
+</div></section>
+
+<section style="max-width: 1200px; margin: 0 auto; padding: 0 24px; box-sizing: border-box; padding-top: 48px">
+<div role="group" aria-label="Members sections" style="display: flex; flex-wrap: wrap; gap: 10px; padding-bottom: 24px; border-bottom: 1px solid #2A3136">
+<button type="button" class="tab" data-tab="signups" aria-pressed="true">Sign-Ups</button><button type="button" class="tab" data-tab="give" aria-pressed="false">Give</button><button type="button" class="tab" data-tab="connect" aria-pressed="false">Grace Connect</button>
+</div></section>
+
+<div data-panel="signups">
+<div style="padding-top: 48px">
+<section id="nursery-signup" style="max-width: 1200px; margin: 0 auto; padding: 0 24px; box-sizing: border-box; padding-bottom: 96px">
+<div style="background: #1A1F23; border: 1px solid #2A3136; border-radius: 24px; padding: 40px; display: flex; flex-wrap: wrap; gap: 24px 40px; align-items: center; justify-content: space-between">
+<div style="flex: 1 1 480px; display: flex; flex-direction: column; gap: 14px">
+<p style="margin: 0 0 12px; font-size: 0.8rem; font-weight: 600; letter-spacing: 0.14em; text-transform: uppercase; margin: 0; color: #3AAEE8">Serve · Every Sunday</p>
+<h2 style="margin: 0; font-family: Outfit, sans-serif; font-weight: 500; font-size: 2.4rem; line-height: 1.15; color: #EEF1F3">Nursery sign-up</h2>
+<p style="margin: 0; font-size: 1.05rem; line-height: 1.65; color: #A7AFB5">Help care for our littlest ones during the 10:30 AM service. Pick an open Sunday on our sign-up page.</p>
+</div>
+<a href="https://www.signupgenius.com/go/10C0D48A4AF23A0FCC34-50046291-grace" style="display: inline-flex; align-items: center; min-height: 48px; padding: 0 24px; border-radius: 999px; background: #3FD67A; color: #06210F; font-weight: 600; text-decoration: none">Sign up for nursery</a>
+</div></section>
+
+<section style="max-width: 1200px; margin: 0 auto; padding: 0 24px; box-sizing: border-box; padding-bottom: 96px; margin-top: -48px">
+<div style="background: #1A1F23; border: 1px solid #2A3136; border-radius: 24px; padding: 40px; display: flex; flex-wrap: wrap; gap: 24px 40px; align-items: center; justify-content: space-between">
+<div style="flex: 1 1 480px; display: flex; flex-direction: column; gap: 14px">
+<p style="margin: 0 0 12px; font-size: 0.8rem; font-weight: 600; letter-spacing: 0.14em; text-transform: uppercase; margin: 0; color: #3FD67A">March 18–20, 2027</p>
+<h2 style="margin: 0; font-family: Outfit, sans-serif; font-weight: 500; font-size: 2.4rem; line-height: 1.15; color: #EEF1F3">Adult Fellowship Retreat</h2>
+<p style="margin: 0; font-size: 1.05rem; line-height: 1.65; color: #A7AFB5">Thursday evening to Saturday afternoon at Camp David International in Hesston, KS.</p>
+</div>
+<span style="display: inline-flex; align-items: center; min-height: 48px; padding: 0 24px; border-radius: 999px; border: 1px dashed #4A545B; color: #A7AFB5; font-weight: 600">Sign-up coming soon</span>
+</div>
+</section></div>
+</div>
+
+<div data-panel="give" hidden>
+<section style="max-width: 1200px; margin: 0 auto; padding: 0 24px; box-sizing: border-box; padding-top: 48px; padding-bottom: 96px">
+<div style="background: #1A1F23; border: 1px solid #2A3136; border-radius: 24px; padding: 48px 40px; display: flex; flex-wrap: wrap; gap: 32px; align-items: center; justify-content: space-between">
+<div style="flex: 1 1 460px; display: flex; flex-direction: column; gap: 14px">
+<p style="margin: 0 0 12px; font-size: 0.8rem; font-weight: 600; letter-spacing: 0.14em; text-transform: uppercase; margin: 0; color: #3FD67A">Give</p>
+<h2 style="margin: 0; font-family: Outfit, sans-serif; font-weight: 500; font-size: 2.4rem; line-height: 1.15; color: #EEF1F3">Give generously.</h2>
+<p style="margin: 0; font-size: 1.05rem; line-height: 1.65; color: #A7AFB5">Your tithes and offerings support the ministry of Grace Church in Wichita and beyond. Give securely online through PayPal.</p>
+</div>
+<a href="#" style="display: inline-flex; align-items: center; min-height: 48px; padding: 0 24px; border-radius: 999px; background: #3FD67A; color: #06210F; font-weight: 600; text-decoration: none">Give with PayPal</a>
+</div></section>
+</div>
+
+<div data-panel="connect" hidden>
+<section style="max-width: 1200px; margin: 0 auto; padding: 0 24px; box-sizing: border-box; padding-top: 48px; padding-bottom: 96px">
+<div style="background: #1A1F23; border: 1px solid #2A3136; border-radius: 24px; padding: 48px 40px; display: flex; flex-wrap: wrap; gap: 32px; align-items: center; justify-content: space-between">
+<div style="flex: 1 1 460px; display: flex; flex-direction: column; gap: 14px">
+<p style="margin: 0 0 12px; font-size: 0.8rem; font-weight: 600; letter-spacing: 0.14em; text-transform: uppercase; margin: 0; color: #3AAEE8">Grace Connect</p>
+<h2 style="margin: 0; font-family: Outfit, sans-serif; font-weight: 500; font-size: 2.4rem; line-height: 1.15; color: #EEF1F3">Our church family on Facebook.</h2>
+<p style="margin: 0; font-size: 1.05rem; line-height: 1.65; color: #A7AFB5">Grace Connect is our Facebook group for the Grace Church family. Join to stay up to date and connected with one another through the week.</p></div>
+<a href="https://www.facebook.com/groups/829044510596012/about" style="display: inline-flex; align-items: center; min-height: 48px; padding: 0 24px; border-radius: 999px; background: #3FD67A; color: #06210F; font-weight: 600; text-decoration: none">Join Grace Connect</a>
+</div></section>
+</div>
+</main>
+<main class="page" id="page-beliefs" data-route="beliefs" data-title="What We Believe" hidden>
+
+<section style="background: #14181B; border-bottom: 1px solid #2A3136">
+<div style="max-width: 1200px; margin: 0 auto; padding: 0 24px; box-sizing: border-box; padding-top: 64px; padding-bottom: 72px; display: flex; flex-direction: column; gap: 18px">
+
+<p style="margin: 0 0 12px; font-size: 0.8rem; font-weight: 600; letter-spacing: 0.14em; text-transform: uppercase; margin: 0; color: #3FD67A">What We Believe</p>
+<h1 style="margin: 0; font-family: Outfit, sans-serif; font-weight: 400; font-size: 3.5rem; line-height: 1.05; letter-spacing: -1px">Grounded in <span style="color: #3AAEE8">God&#39;s Word.</span></h1>
+<p style="margin: 0; font-size: 1.05rem; line-height: 1.65; color: #A7AFB5; font-size: 1.2rem; max-width: 660px">We are a non-denominational church where Christ is first and Scripture is our answer, no matter the situation. Here is what we believe.</p>
+</div></section>
+
+<section style="max-width: 1200px; margin: 0 auto; padding: 0 24px; box-sizing: border-box; padding-top: 48px"><img src="img/w1.jpg" alt="The Grace Church family worshiping together" style="width: 100%; height: 480px; object-fit: cover; object-position: center 40%; border-radius: 24px; display: block"></section>
+<section style="max-width: 1200px; margin: 0 auto; padding: 0 24px; box-sizing: border-box; padding-top: 72px; padding-bottom: 96px; display: flex; flex-direction: column; gap: 16px; max-width: 1000px">
+<article style="display: flex; flex-wrap: wrap; gap: 16px 32px; background: #1A1F23; border: 1px solid #2A3136; border-radius: 20px; padding: 32px"><div style="flex: 0 0 56px; height: 56px; border-radius: 56px; border: 2px solid #3FD67A; display: flex; align-items: center; justify-content: center; font-family: Outfit, sans-serif; font-size: 1.4rem; color: #3FD67A">1</div><div style="flex: 1 1 420px; display: flex; flex-direction: column; gap: 10px"><h2 style="margin: 0; font-family: Outfit, sans-serif; font-weight: 500; font-size: 2.4rem; line-height: 1.15; color: #EEF1F3; font-size: 1.7rem">Scripture</h2><p style="margin: 0; font-size: 1.05rem; line-height: 1.65; color: #A7AFB5">The Bible is the inspired Word of God (II Tim. 3:16; II Pet. 1:20, 21).</p></div></article><article style="display: flex; flex-wrap: wrap; gap: 16px 32px; background: #1A1F23; border: 1px solid #2A3136; border-radius: 20px; padding: 32px"><div style="flex: 0 0 56px; height: 56px; border-radius: 56px; border: 2px solid #3AAEE8; display: flex; align-items: center; justify-content: center; font-family: Outfit, sans-serif; font-size: 1.4rem; color: #3AAEE8">2</div><div style="flex: 1 1 420px; display: flex; flex-direction: column; gap: 10px"><h2 style="margin: 0; font-family: Outfit, sans-serif; font-weight: 500; font-size: 2.4rem; line-height: 1.15; color: #EEF1F3; font-size: 1.7rem">God</h2><p style="margin: 0; font-size: 1.05rem; line-height: 1.65; color: #A7AFB5">There is one God, Creator of all, who exists in three persons – the Father, the Son, and the Holy Spirit (Genesis. 1:1; Isaiah 61:1; Luke 4:18-21; John 1:3; 10:31; Matthew 3:16,17; 28:18-20; Ephesians 4:5,6).</p></div></article><article style="display: flex; flex-wrap: wrap; gap: 16px 32px; background: #1A1F23; border: 1px solid #2A3136; border-radius: 20px; padding: 32px"><div style="flex: 0 0 56px; height: 56px; border-radius: 56px; border: 2px solid #3FD67A; display: flex; align-items: center; justify-content: center; font-family: Outfit, sans-serif; font-size: 1.4rem; color: #3FD67A">3</div><div style="flex: 1 1 420px; display: flex; flex-direction: column; gap: 10px"><h2 style="margin: 0; font-family: Outfit, sans-serif; font-weight: 500; font-size: 2.4rem; line-height: 1.15; color: #EEF1F3; font-size: 1.7rem">Man</h2><p style="margin: 0; font-size: 1.05rem; line-height: 1.65; color: #A7AFB5">Man was made holy in the image of God and fell by Adam’s free will into sin (Genesis 1-3). Man is born without the moral ability to please God (Romans 8:7). He has a sinful nature and cannot please God because his will is limited by his desire to please himself rather than God (Isaiah 53:6). All of man’s natural works outside of Christ are sinful (Isaiah 64:6).</p></div></article><article style="display: flex; flex-wrap: wrap; gap: 16px 32px; background: #1A1F23; border: 1px solid #2A3136; border-radius: 20px; padding: 32px"><div style="flex: 0 0 56px; height: 56px; border-radius: 56px; border: 2px solid #3AAEE8; display: flex; align-items: center; justify-content: center; font-family: Outfit, sans-serif; font-size: 1.4rem; color: #3AAEE8">4</div><div style="flex: 1 1 420px; display: flex; flex-direction: column; gap: 10px"><h2 style="margin: 0; font-family: Outfit, sans-serif; font-weight: 500; font-size: 2.4rem; line-height: 1.15; color: #EEF1F3; font-size: 1.7rem">Salvation</h2><p style="margin: 0; font-size: 1.05rem; line-height: 1.65; color: #A7AFB5">We are commanded to make disciples of all nations (Matthew 28:19). All whom God has chosen out of every nation will be saved by His grace (John 6:37; Ephesians 1:4; I Peter 1:2). Once in Christ by repentance and faith, they will be preserved by Christ and will persevere to the end (John 5:24). Their salvation cannot be forfeited by any means (Romans 8:1; John 10:27-30).</p></div></article><article style="display: flex; flex-wrap: wrap; gap: 16px 32px; background: #1A1F23; border: 1px solid #2A3136; border-radius: 20px; padding: 32px"><div style="flex: 0 0 56px; height: 56px; border-radius: 56px; border: 2px solid #3FD67A; display: flex; align-items: center; justify-content: center; font-family: Outfit, sans-serif; font-size: 1.4rem; color: #3FD67A">5</div><div style="flex: 1 1 420px; display: flex; flex-direction: column; gap: 10px"><h2 style="margin: 0; font-family: Outfit, sans-serif; font-weight: 500; font-size: 2.4rem; line-height: 1.15; color: #EEF1F3; font-size: 1.7rem">Repentance &amp; Judgment</h2><p style="margin: 0; font-size: 1.05rem; line-height: 1.65; color: #A7AFB5">God commands all people to repent (Acts 17:30). God’s law in man’s conscience and the witness of God’s creation render every unbeliever inexcusable for his unbelief (Romans 1:20; 2:15). All who refuse to repent will be justifiably condemned by God (John 3:18; Revelation 20:11-14).</p></div></article><article style="display: flex; flex-wrap: wrap; gap: 16px 32px; background: #1A1F23; border: 1px solid #2A3136; border-radius: 20px; padding: 32px"><div style="flex: 0 0 56px; height: 56px; border-radius: 56px; border: 2px solid #3AAEE8; display: flex; align-items: center; justify-content: center; font-family: Outfit, sans-serif; font-size: 1.4rem; color: #3AAEE8">6</div><div style="flex: 1 1 420px; display: flex; flex-direction: column; gap: 10px"><h2 style="margin: 0; font-family: Outfit, sans-serif; font-weight: 500; font-size: 2.4rem; line-height: 1.15; color: #EEF1F3; font-size: 1.7rem">The Church</h2><p style="margin: 0; font-size: 1.05rem; line-height: 1.65; color: #A7AFB5">The local church is Christ’s institution for building His kingdom in this world (Matthew 16:18). Christ gives gifted leaders to the church for the equipping of the believers, for the work of ministry, for the building up of His body (Titus 1:5; Ephesians 4:11,12).</p></div></article><article style="display: flex; flex-wrap: wrap; gap: 16px 32px; background: #1A1F23; border: 1px solid #2A3136; border-radius: 20px; padding: 32px"><div style="flex: 0 0 56px; height: 56px; border-radius: 56px; border: 2px solid #3FD67A; display: flex; align-items: center; justify-content: center; font-family: Outfit, sans-serif; font-size: 1.4rem; color: #3FD67A">7</div><div style="flex: 1 1 420px; display: flex; flex-direction: column; gap: 10px"><h2 style="margin: 0; font-family: Outfit, sans-serif; font-weight: 500; font-size: 2.4rem; line-height: 1.15; color: #EEF1F3; font-size: 1.7rem">Christ&#39;s Return</h2><p style="margin: 0; font-size: 1.05rem; line-height: 1.65; color: #A7AFB5">Jesus Christ will return physically to this earth at a time in the future known only to God (Acts 1:11; Matthew 24:36). Believers who are alive at His coming will be caught up to meet Him in the air and will forever be with Him (I Thessalonians 4:17). He will raise the dead, and personally judge all men (Acts 17:31; Romans 2:6-11; II Corinthians 5:10-11). His judgment will result in eternal punishment for all who reject His saving grace, and eternal joy and blessing for all of His redeemed people who will live forever in the new heavens and the new earth where only righteousness will dwell (Matthew 25:31-46; II Thessalonians 1:3-10). As we eagerly anticipate the day of His return, we are to occupy ourselves by doing His will as revealed to us in the Bible (Luke 19:11-27; II Peter 3:10-18).</p></div></article>
+</section>
+</main>
+<main class="page" id="page-about" data-route="about" data-title="About" hidden>
+
+<section style="background: #14181B; border-bottom: 1px solid #2A3136">
+<div style="max-width: 1200px; margin: 0 auto; padding: 0 24px; box-sizing: border-box; padding-top: 72px; padding-bottom: 80px; display: flex; flex-direction: column; gap: 18px">
+<p style="margin: 0 0 12px; font-size: 0.8rem; font-weight: 600; letter-spacing: 0.14em; text-transform: uppercase; margin: 0; color: #3FD67A">About Grace</p>
+<h1 style="margin: 0; font-family: Outfit, sans-serif; font-weight: 400; font-size: 3.5rem; line-height: 1.05; letter-spacing: -1px">A community living by <span style="color: #3AAEE8">the grace of God.</span></h1>
+<p style="margin: 0; font-size: 1.05rem; line-height: 1.65; color: #A7AFB5; font-size: 1.2rem; max-width: 700px">Grace Church is a community of believers who live by the grace of God. Our purpose is to express God&#39;s one-way love back to Him in worship, fellowship and outreach.</p>
+</div></section>
+<section style="max-width: 1200px; margin: 0 auto; padding: 0 24px; box-sizing: border-box; padding-top: 48px"><img src="img/w3.jpg" alt="Sunday teaching at Grace Church" style="width: 100%; height: 480px; object-fit: cover; object-position: center 40%; border-radius: 24px; display: block"></section>
+
+<section style="max-width: 1200px; margin: 0 auto; padding: 0 24px; box-sizing: border-box; padding-top: 96px; padding-bottom: 80px; display: flex; flex-wrap: wrap; gap: 56px; align-items: center">
+<blockquote style="flex: 1 1 440px; margin: 0; font-family: Outfit, sans-serif; font-weight: 300; font-size: 2.4rem; line-height: 1.25; color: #EEF1F3">&#8220;Grace is God&#39;s <span style="color: #3FD67A">one-way love</span> lavished on us in <span style="color: #3AAEE8">Jesus Christ.</span>&#8221;</blockquote>
+<div style="flex: 1 1 440px; display: flex; flex-direction: column; gap: 16px">
+<p style="margin: 0 0 12px; font-size: 0.8rem; font-weight: 600; letter-spacing: 0.14em; text-transform: uppercase; margin: 0; color: #3AAEE8">Who we are</p>
+<p style="margin: 0; font-size: 1.05rem; line-height: 1.65; color: #A7AFB5">We are a small church that is growing in Wichita, and we would love for you and your family to be on this journey with us. Small churches tend to get a bad reputation, but all churches start somewhere.</p>
+<p style="margin: 0; font-size: 1.05rem; line-height: 1.65; color: #A7AFB5">If you are in need of a church family, look no further. The support and love from our body is one that can only come from the Lord. We would love to welcome families whose talents and gifts could mesh well with our church body!</p>
+</div></section>
+
+<section style="background: #14181B; border-top: 1px solid #2A3136; border-bottom: 1px solid #2A3136">
+<div style="max-width: 1200px; margin: 0 auto; padding: 0 24px; box-sizing: border-box; padding-top: 96px; padding-bottom: 96px">
+<p style="margin: 0 0 12px; font-size: 0.8rem; font-weight: 600; letter-spacing: 0.14em; text-transform: uppercase; color: #3FD67A">Our mission</p>
+<h2 style="margin: 0; font-family: Outfit, sans-serif; font-weight: 500; font-size: 2.4rem; line-height: 1.15; color: #EEF1F3; max-width: 820px; margin-bottom: 16px">To bring the gospel to those within our community.</h2>
+<p style="margin: 0; font-size: 1.05rem; line-height: 1.65; color: #A7AFB5; max-width: 760px; margin-bottom: 40px">We are non-denominational, but we strive to reform the way others see church.</p>
+<div style="display: flex; flex-wrap: wrap; gap: 20px">
+<div style="flex: 1 1 280px; background: #1A1F23; border: 1px solid #2A3136; border-radius: 20px; padding: 28px; display: flex; flex-direction: column; gap: 12px"><div style="width: 40px; height: 4px; border-radius: 4px; background: #3FD67A"></div><h3 style="margin: 0; font-family: Outfit, sans-serif; font-weight: 500; font-size: 1.4rem; color: #EEF1F3">Christ is first</h3><p style="margin: 0; font-size: 1.05rem; line-height: 1.65; color: #A7AFB5; font-size: 1rem">This is a place where Christ is first and we are last.</p></div>
+<div style="flex: 1 1 280px; background: #1A1F23; border: 1px solid #2A3136; border-radius: 20px; padding: 28px; display: flex; flex-direction: column; gap: 12px"><div style="width: 40px; height: 4px; border-radius: 4px; background: #3AAEE8"></div><h3 style="margin: 0; font-family: Outfit, sans-serif; font-weight: 500; font-size: 1.4rem; color: #EEF1F3">Scripture is our answer</h3><p style="margin: 0; font-size: 1.05rem; line-height: 1.65; color: #A7AFB5; font-size: 1rem">This is a place where Scripture is our answer, no matter the situation.</p></div>
+<div style="flex: 1 1 280px; background: #1A1F23; border: 1px solid #2A3136; border-radius: 20px; padding: 28px; display: flex; flex-direction: column; gap: 12px"><div style="width: 40px; height: 4px; border-radius: 4px; background: #3FD67A"></div><h3 style="margin: 0; font-family: Outfit, sans-serif; font-weight: 500; font-size: 1.4rem; color: #EEF1F3">Christ is at work</h3><p style="margin: 0; font-size: 1.05rem; line-height: 1.65; color: #A7AFB5; font-size: 1rem">This is a place where Christ is at work, in our lives and in our community.</p></div>
+</div></div></section>
+
+<section style="max-width: 1200px; margin: 0 auto; padding: 0 24px; box-sizing: border-box; padding-top: 96px; padding-bottom: 96px">
+<p style="margin: 0 0 12px; font-size: 0.8rem; font-weight: 600; letter-spacing: 0.14em; text-transform: uppercase; color: #3AAEE8">Our pastors &amp; elders</p>
+<h2 style="margin: 0; font-family: Outfit, sans-serif; font-weight: 500; font-size: 2.4rem; line-height: 1.15; color: #EEF1F3; margin-bottom: 12px">Meet our leaders.</h2>
+<p style="margin: 0; font-size: 1.05rem; line-height: 1.65; color: #A7AFB5; max-width: 760px; margin-bottom: 40px">All of our leaders and teachers throughout the church have a love for the Word and a hunger to reach the lost.</p>
+<div style="display: flex; flex-wrap: wrap; gap: 24px">
+<article style="flex: 1 1 440px; background: #1A1F23; border: 1px solid #2A3136; border-radius: 24px; overflow: hidden; display: flex; flex-direction: column"><img src="img/louis3.jpg" alt="Pastor Louis Walthers" style="width: 100%; height: 420px; object-fit: cover; object-position: center 35%; display: block"><div style="padding: 32px; display: flex; flex-direction: column; gap: 12px"><p style="margin: 0; color: #3FD67A; font-weight: 600; font-size: 0.85rem; letter-spacing: 0.1em; text-transform: uppercase">Teaching Pastor · Elder</p><h3 style="margin: 0; font-family: Outfit, sans-serif; font-weight: 500; font-size: 1.8rem; color: #EEF1F3">Pastor Louis Walthers</h3><p style="margin: 0; font-size: 1.05rem; line-height: 1.65; color: #A7AFB5; font-size: 1rem">Pastor Louis Walthers has taught for more than 25 years, faithfully, wherever the Lord has planted him. His teaching is doctrinally sound and very applicable to our daily lives.</p><p style="margin: 0; font-size: 1.05rem; line-height: 1.65; color: #A7AFB5; font-size: 1rem">His wife Cindy is our children&#39;s Sunday School teacher. She is gifted at supporting Pastor Walthers and helps with numerous things throughout the church.</p><a href="https://www.youtube.com/@gracechurchofwichita" style="color: #3FD67A; font-weight: 600; text-decoration: none">Listen to his teaching →</a></div></article>
+<article style="flex: 1 1 440px; background: #1A1F23; border: 1px solid #2A3136; border-radius: 24px; overflow: hidden; display: flex; flex-direction: column"><img src="img/larry3.jpg" alt="Pastor Larry Beck" style="width: 100%; height: 420px; object-fit: cover; object-position: center 35%; display: block"><div style="padding: 32px; display: flex; flex-direction: column; gap: 12px"><p style="margin: 0; color: #3AAEE8; font-weight: 600; font-size: 0.85rem; letter-spacing: 0.1em; text-transform: uppercase">Pastor · Elder</p><h3 style="margin: 0; font-family: Outfit, sans-serif; font-weight: 500; font-size: 1.8rem; color: #EEF1F3">Pastor Larry Beck</h3><p style="margin: 0; font-size: 1.05rem; line-height: 1.65; color: #A7AFB5; font-size: 1rem">Pastor Larry Beck is our adult Sunday School teacher and is gifted in discipleship throughout the church.</p><p style="margin: 0; font-size: 1.05rem; line-height: 1.65; color: #A7AFB5; font-size: 1rem">His wife Julie is a great support and also helps run a young adult ministry in their home.</p></div></article>
+</div></section>
+
+<section style="max-width: 1200px; margin: 0 auto; padding: 0 24px; box-sizing: border-box; padding-bottom: 96px">
+<div style="background: #1A1F23; border: 1px solid #2A3136; border-radius: 24px; padding: 48px 40px; display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 32px">
+<div style="flex: 1 1 460px; display: flex; flex-direction: column; gap: 12px">
+<h2 style="margin: 0; font-family: Outfit, sans-serif; font-weight: 500; font-size: 2.4rem; line-height: 1.15; color: #EEF1F3">Join us this Sunday.</h2>
+<p style="margin: 0; font-size: 1.05rem; line-height: 1.65; color: #A7AFB5">Sunday School starts at 9:30 AM, followed by our main service at 10:30 AM. We meet at 1855 S. Rock Road, Suite 143, Wichita, KS 67207.</p></div>
+<div style="display: flex; flex-wrap: wrap; gap: 12px"><a href="https://www.google.com/maps/search/?api=1&amp;query=1855+S+Rock+Rd+Suite+143+Wichita+KS+67207" style="display: inline-flex; align-items: center; min-height: 48px; padding: 0 24px; border-radius: 999px; background: #3FD67A; color: #06210F; font-weight: 600; text-decoration: none">Get Directions</a><a href="https://www.youtube.com/@gracechurchofwichita" style="display: inline-flex; align-items: center; min-height: 48px; padding: 0 24px; border-radius: 999px; border: 1px solid #4A545B; color: #EEF1F3; font-weight: 500; text-decoration: none">Watch Sermons</a></div>
+</div></section>
+</main>
+<footer style="background: #14181B; border-top: 1px solid #2A3136">
+<div style="max-width: 1200px; margin: 0 auto; padding: 0 24px; box-sizing: border-box; display: flex; flex-wrap: wrap; gap: 40px; padding-top: 56px; padding-bottom: 32px">
+<div style="flex: 2 1 280px; display: flex; flex-direction: column; gap: 14px">
+<div style="display: flex; align-items: center; gap: 12px"><svg width="40" height="40" viewBox="-17.5 24.0 215.0 215.0" role="img" aria-label="Grace Church mark"><defs><linearGradient id="gftg" gradientUnits="userSpaceOnUse" x1="145" y1="34" x2="60" y2="229"><stop offset="0" stop-color="#34CDB8"></stop><stop offset="0.5" stop-color="#27B4D2"></stop><stop offset="1" stop-color="#2A8EDC"></stop></linearGradient><linearGradient id="gftc" gradientUnits="userSpaceOnUse" x1="40" y1="40" x2="140" y2="160"><stop offset="0" stop-color="#6BE38E"></stop><stop offset="1" stop-color="#1DBF5C"></stop></linearGradient></defs><path d="M141.0 79.4 A55 55 0 1 0 141.0 120.6" fill="none" stroke="url(#gftc)" stroke-width="22"></path><path d="M145 34.0 V170 A48 48 0 0 1 97 218 H45" fill="none" stroke="url(#gftg)" stroke-width="22"></path></svg><span style="font-family: Outfit, sans-serif; font-size: 1.3rem"><span style="color: #3FD67A">grace</span><span style="color: #3AAEE8">church</span></span></div>
+<p style="margin: 0; font-size: 1.05rem; line-height: 1.65; color: #A7AFB5; font-size: 0.95rem">Bible centered. Family focused.</p></div>
+<div style="flex: 1 1 200px; font-size: 0.95rem; line-height: 1.8; color: #A7AFB5"><p style="margin: 0 0 12px; font-size: 0.8rem; font-weight: 600; letter-spacing: 0.14em; text-transform: uppercase; color: #EEF1F3">Visit</p>1855 S Rock Rd, Suite 143<br>Wichita, KS 67207<br>Sundays 9:30 &amp; 10:30 AM</div>
+<div style="flex: 1 1 200px; font-size: 0.95rem; line-height: 1.8; color: #A7AFB5"><p style="margin: 0 0 12px; font-size: 0.8rem; font-weight: 600; letter-spacing: 0.14em; text-transform: uppercase; color: #EEF1F3">Contact</p><a href="tel:+13162586847" style="color: #A7AFB5">(316) 258-6847</a><br><a href="mailto:gracechurchofwichita@outlook.com" style="color: #A7AFB5">gracechurchofwichita@outlook.com</a><br><a href="https://www.facebook.com/gracechurchks/" style="color: #3FD67A; font-weight: 600; text-decoration: none">Facebook</a> · <a href="https://www.youtube.com/@gracechurchofwichita" style="color: #3FD67A; font-weight: 600; text-decoration: none">YouTube</a></div>
+</div>
+<div style="max-width: 1200px; margin: 0 auto; padding: 0 24px; box-sizing: border-box; padding-top: 20px; padding-bottom: 28px; border-top: 1px solid #2A3136; font-size: 0.85rem; color: #8C959C">© 2026 Grace Church of Wichita</div>
+</footer>
+
+</div>
+<script>
+{
+  const pages = [...document.querySelectorAll('.page')];
+  const ids = pages.map(p => p.dataset.route);
+  const navLinks = [...document.querySelectorAll('a[href^="#"]')];
+  function show(hash) {
+    const h = (hash || '').replace('#', '');
+    let page = ids.includes(h) ? h : null, target = null;
+    if (!page && h) {
+      target = document.getElementById(h);
+      const p = target && target.closest('.page');
+      page = p ? p.dataset.route : 'home';
+    }
+    page = page || 'home';
+    pages.forEach(p => { p.hidden = p.dataset.route !== page; });
+    document.querySelectorAll('#nav a').forEach(a => a.setAttribute('aria-current', a.getAttribute('href') === '#' + page ? 'page' : 'false'));
+    const cur = document.getElementById('page-' + page);
+    document.title = (page === 'home' ? '' : cur.dataset.title + ' · ') + 'Grace Church of Wichita';
+    if (target) target.scrollIntoView(); else window.scrollTo(0, 0);
+  }
+  window.addEventListener('hashchange', () => show(location.hash));
+  show(location.hash);
+  document.querySelectorAll('.tab').forEach(b => b.addEventListener('click', () => {
+    document.querySelectorAll('.tab').forEach(t => t.setAttribute('aria-pressed', t === b ? 'true' : 'false'));
+    document.querySelectorAll('[data-panel]').forEach(p => { p.hidden = p.dataset.panel !== b.dataset.tab; });
+  }));
+}
+</script>
+</body>
+</html>
